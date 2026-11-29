@@ -1,0 +1,8 @@
+{
+  "java.project.sourcePaths": [
+    "./THEORY/Arrays",
+    "./THEORY/Loops",
+    "./THEORY/Patterns",
+    "./THEORY/PnC"
+  ]
+}
