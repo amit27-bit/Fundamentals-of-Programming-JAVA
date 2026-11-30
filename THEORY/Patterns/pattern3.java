@@ -9,5 +9,6 @@ public class pattern3 {
             }
             System.out.println();
         }
+        scn.close();
     }
 }

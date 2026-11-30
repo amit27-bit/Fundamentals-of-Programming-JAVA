@@ -5,6 +5,7 @@ public class loop4 {
         int n= scn.nextInt();
         String s= grading(n);
         System.out.print(s);
+        scn.close();
     }
     public static String grading(int n){
         if(n>90){

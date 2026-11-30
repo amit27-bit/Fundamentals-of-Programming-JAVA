@@ -5,6 +5,7 @@ public class pnc1 {
         int n= scn.nextInt();
         int ans= pnc(n);
         System.out.print(ans);
+        scn.close();
     }
     public static int pnc(int n){
         int a= 1;

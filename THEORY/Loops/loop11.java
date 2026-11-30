@@ -5,6 +5,7 @@ public class loop11 {
         int n= scn.nextInt();
         String s= number(n);
         System.out.print(s);
+        scn.close();
     }
     public static String number(int n){
         if(n<=1){

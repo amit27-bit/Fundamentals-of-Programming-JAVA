@@ -6,5 +6,6 @@ public class pattern1 {
         for(int i= 1; i<=n; i++){
             System.out.print("*");
         }
+        scn.close();
     }
 }

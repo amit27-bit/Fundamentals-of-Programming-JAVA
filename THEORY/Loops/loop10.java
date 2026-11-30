@@ -8,6 +8,7 @@ public class loop10 {
             ans= -1;
         }
         System.out.print(ans);
+        scn.close();
     }
     public static int count(int n){
         int c= 0;

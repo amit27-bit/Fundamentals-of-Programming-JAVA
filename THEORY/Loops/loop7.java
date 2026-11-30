@@ -7,5 +7,6 @@ public class loop7 {
             System.out.print(n+" ");
             n--;
         }
+        scn.close();
     }
 }

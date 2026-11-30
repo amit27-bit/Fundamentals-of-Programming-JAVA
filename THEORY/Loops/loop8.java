@@ -5,6 +5,7 @@ public class loop8 {
         int n= scn.nextInt();
         int ans= reverse(n);
         System.out.print(ans);
+        scn.close();
     }
     public static int reverse(int n){
         int rev= 0;

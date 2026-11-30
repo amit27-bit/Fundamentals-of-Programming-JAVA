@@ -9,6 +9,7 @@ public class loop12 {
         else{
             System.out.print("Not Prime");
         }
+        scn.close();
     }
     public static boolean isPrime(int n){
         if(n<=1){

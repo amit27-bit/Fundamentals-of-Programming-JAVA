@@ -5,6 +5,7 @@ public class pnc3 {
         int n= scn.nextInt();
         int ans= factorial(n);
         System.out.print(ans);
+        scn.close();
     }
     public static int factorial(int n){
         int fact= 1;

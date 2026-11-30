@@ -6,6 +6,7 @@ public class loop2 {
         int b= scn.nextInt();
         int ans= max(a, b);
         System.out.print(ans);
+        scn.close();
     }
     public static int max(int a, int b){
         if(a>b){

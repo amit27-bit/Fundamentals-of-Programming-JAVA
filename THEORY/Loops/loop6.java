@@ -8,5 +8,6 @@ public class loop6 {
             System.out.print(a+" ");
             a+=4;
         }
+        scn.close();
     }
 }

@@ -6,6 +6,7 @@ public class pnc4 {
         int r= scn.nextInt();
         String s= number(n, r);
         System.out.print(s);
+        scn.close();
     }
     public static String number(int n, int r){
         int a=1;

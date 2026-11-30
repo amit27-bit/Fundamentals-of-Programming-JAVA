@@ -8,5 +8,6 @@ import java.util.*;
                 System.out.print(i+" ");
             }
         }
+        scn.close();
     }
 }

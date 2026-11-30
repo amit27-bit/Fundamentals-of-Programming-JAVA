@@ -5,6 +5,7 @@ public class loop3 {
         int n= scn.nextInt();
         String s= divisible(n);
         System.out.print(s);
+        scn.close();
     }
     public static String divisible(int n){
         if(n%2==0 || n%3==0){
