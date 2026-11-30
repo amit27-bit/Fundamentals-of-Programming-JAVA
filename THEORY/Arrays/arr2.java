@@ -9,6 +9,7 @@ public class arr2 {
         }
         int ans= sum(arr);
         System.out.print(ans);
+        scn.close();
     }
     public static int sum(int [] arr){
         int sum=0;

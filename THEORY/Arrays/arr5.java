@@ -9,6 +9,7 @@ public class arr5 {
         }
         int ans= min(arr);
         System.out.print(ans);
+        scn.close();
     }
     public static int min(int [] arr){
         int min= Integer.MAX_VALUE;

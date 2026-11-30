@@ -13,6 +13,7 @@ public class arr7 {
         for(int a=0; a<n; a++){
             System.out.print(arr[a]+" ");
         }
+        scn.close();
     }
     public static void swap(int [] arr, int i, int j){
         int temp= arr[i];

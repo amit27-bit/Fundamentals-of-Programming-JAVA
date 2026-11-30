@@ -11,6 +11,7 @@ public class arr9 {
         for(int k=0; k<arr.length; k++){
             System.out.print(arr[k]+" ");
         }
+        scn.close();
     }
     public static void swap(int [] arr){
         int max= Integer.MIN_VALUE;

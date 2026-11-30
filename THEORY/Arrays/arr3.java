@@ -9,6 +9,7 @@ public class arr3 {
         }
         float ans= avg(arr);
         System.out.print(ans);
+        scn.close();
     }
     public static int avg(int [] arr){
         int sum=0;

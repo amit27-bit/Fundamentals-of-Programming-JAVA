@@ -11,6 +11,7 @@ public class arr10 {
         for(int k=0; k<n; k++){
             System.out.print(arr[k]+" ");
         }
+        scn.close();        
     }
     public static void swap(int [] arr){
         int temp= arr[0];

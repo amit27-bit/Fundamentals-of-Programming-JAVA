@@ -8,6 +8,7 @@ public class arr1 {
             arr[i]= scn.nextInt();
         }
         print(arr);
+        scn.close();
     }
     public static void print(int [] arr){
         for(int i=0; i<arr.length; i++){

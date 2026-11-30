@@ -9,6 +9,7 @@ public class arr6 {
         }
         int ans= count(arr);
         System.out.print(ans);
+        scn.close();
     }
     public static int count(int [] arr){
         int max= Integer.MIN_VALUE;
