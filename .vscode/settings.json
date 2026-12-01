@@ -4,6 +4,7 @@
     "./THEORY/Loops",
     "./THEORY/Patterns",
     "./THEORY/PnC",
-    "./THEORY/ArrayList"
+    "./THEORY/ArrayList",
+    "./THEORY/ArrayMatrix"
   ]
 }
