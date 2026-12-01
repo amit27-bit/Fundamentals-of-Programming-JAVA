@@ -3,6 +3,7 @@
     "./THEORY/Arrays",
     "./THEORY/Loops",
     "./THEORY/Patterns",
-    "./THEORY/PnC"
+    "./THEORY/PnC",
+    "./THEORY/ArrayList"
   ]
 }
