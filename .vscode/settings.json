@@ -1,10 +1,13 @@
 {
   "java.project.sourcePaths": [
-    "./THEORY/Arrays",
-    "./THEORY/Loops",
-    "./THEORY/Patterns",
-    "./THEORY/PnC",
-    "./THEORY/ArrayList",
-    "./THEORY/ArrayMatrix"
+    "THEORY/Sorting",
+    "THEORY/PnC",
+    "THEORY/Patterns",
+    "THEORY/Loops",
+    "THEORY/GoodElement",
+    "THEORY/Arrays",
+    "THEORY/ArrayMatrix",
+    "THEORY/ArrayList",
+    "THEORY/Searching"
   ]
 }
